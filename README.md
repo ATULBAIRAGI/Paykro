@@ -1,5 +1,5 @@
 
-# Basic version of PayTM
+#Demo version of Paykro
 
 ## Additional Features
 
